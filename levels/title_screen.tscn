@@ -6,7 +6,7 @@
 [ext_resource type="Theme" uid="uid://d1o8py4xwka6v" path="res://themes/pause_menu.tres" id="3_1xnr2"]
 [ext_resource type="Texture2D" uid="uid://beov0inr4xjg3" path="res://assets/forest/bk/03-back_trees3.png" id="3_74c26"]
 [ext_resource type="Texture2D" uid="uid://buj7y70qp2m8l" path="res://assets/forest/bk/02-back_trees1.png" id="3_yse8y"]
-[ext_resource type="Texture2D" uid="uid://b7ie78p0mccmw" path="res://assets/forest/bk/04-back_trees2.png" id="4_qcbqw"]
+[ext_resource type="Texture2D" uid="uid://b7ie78p0mccmw" path="res://assets/forest/bk/04-back_trees3.png" id="4_qcbqw"]
 [ext_resource type="Texture2D" uid="uid://dfi2f5o27jw8b" path="res://assets/forest/bk/05-bottom_leaf.png" id="6_sna3x"]
 [ext_resource type="Texture2D" uid="uid://dlelebvmk3b31" path="res://assets/forest/bk/06-trees.png" id="8_avdex"]
 [ext_resource type="Texture2D" uid="uid://o3ul6q3xj44k" path="res://assets/fonts/menu_paused.png" id="9_er458"]

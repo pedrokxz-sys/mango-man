@@ -4,9 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://d0ew0qmq0c7fh" path="res://actors/player.tscn" id="1_5t0fn"]
 [ext_resource type="Texture2D" uid="uid://bu7grx2y23smy" path="res://assets/forest/bk/01-sky.png" id="1_tii1u"]
 [ext_resource type="Texture2D" uid="uid://buj7y70qp2m8l" path="res://assets/forest/bk/02-back_trees1.png" id="2_0heyt"]
-[ext_resource type="Texture2D" uid="uid://beov0inr4xjg3" path="res://assets/forest/bk/03-back_trees3.png" id="3_tii1u"]
-[ext_resource type="Texture2D" uid="uid://b7ie78p0mccmw" path="res://assets/forest/bk/04-back_trees2.png" id="4_0heyt"]
 [ext_resource type="PackedScene" uid="uid://dsa7slegyxeuk" path="res://prefabs/big_mushroom.tscn" id="4_naeyk"]
+[ext_resource type="Texture2D" uid="uid://b7ie78p0mccmw" path="res://assets/forest/bk/04-back_trees3.png" id="5_av01a"]
 [ext_resource type="Texture2D" uid="uid://dfi2f5o27jw8b" path="res://assets/forest/bk/05-bottom_leaf.png" id="5_dp75u"]
 [ext_resource type="Texture2D" uid="uid://bnn6ojmvf0r1i" path="res://assets/forest/tileset_forest.png" id="6_j8rs1"]
 [ext_resource type="Texture2D" uid="uid://bbek7nutrkqyo" path="res://assets/forest/bk/055-coulds.png" id="6_l86n5"]
@@ -409,7 +408,7 @@ repeat_size = Vector2(288, 0)
 repeat_times = 3
 
 [node name="Sprite2D" type="Sprite2D" parent="BK/03" unique_id=212967421]
-texture = ExtResource("4_0heyt")
+texture = ExtResource("5_av01a")
 centered = false
 
 [node name="04" type="Parallax2D" parent="BK" unique_id=1347417310]
@@ -419,7 +418,7 @@ repeat_times = 3
 
 [node name="Sprite2D" type="Sprite2D" parent="BK/04" unique_id=170074414]
 position = Vector2(-20, 0)
-texture = ExtResource("3_tii1u")
+texture = ExtResource("5_av01a")
 centered = false
 
 [node name="05" type="Parallax2D" parent="BK" unique_id=1733497464]
@@ -483,9 +482,11 @@ position = Vector2(3248, 168)
 
 [node name="driftwood" parent="prefabs/driftwoods" unique_id=1594138345 instance=ExtResource("13_samdc")]
 position = Vector2(1472, 187)
+move_speed = 3.0
 
 [node name="driftwood2" parent="prefabs/driftwoods" unique_id=694322113 instance=ExtResource("13_samdc")]
 position = Vector2(4848, 187)
+move_speed = 3.0
 
 [node name="spikes" type="Node2D" parent="prefabs" unique_id=695861966]
 

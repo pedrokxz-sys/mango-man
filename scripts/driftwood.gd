@@ -1,6 +1,6 @@
 extends Node2D
 #tempo que a plataforma espara quando chega no final
-const WAIT_DURATION := 1
+const WAIT_DURATION := 0.75
 
 #armazena as propiedades do animatablebody2d
 @onready var plataform := $wood as AnimatableBody2D
@@ -22,7 +22,7 @@ func _ready() -> void:
 #começa a mover a plataforma
 	move_plataform()
 #mantém a plataforma em movimento
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	plataform.position = plataform.position.lerp(follow, 0.5)
 
 #cria o movimento da plataforma

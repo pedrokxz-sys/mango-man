@@ -183,7 +183,7 @@ _data = {
 size = Vector2(10, 9)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ijuys"]
-size = Vector2(12, 11)
+size = Vector2(10, 8)
 
 [node name="hedgehog" type="CharacterBody2D" unique_id=1282746952 groups=["animals", "hedgehog"]]
 position = Vector2(0, -7)

@@ -5,8 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://dvwj6pbkc206x" path="res://assets/tonw/bk/02-mountain.png" id="3_jmlb6"]
 [ext_resource type="Texture2D" uid="uid://bhutryrtb7oll" path="res://assets/tonw/bk/03-ground.png" id="4_ek141"]
 [ext_resource type="Texture2D" uid="uid://vjv0xhe1upan" path="res://assets/tonw/bk/04-ground.png" id="5_ll22q"]
+[ext_resource type="Texture2D" uid="uid://b7ie78p0mccmw" path="res://assets/forest/bk/04-back_trees3.png" id="6_abke0"]
 [ext_resource type="Texture2D" uid="uid://d1jn54lu4jcud" path="res://assets/tonw/bk/05-ground.png" id="6_ce6jw"]
-[ext_resource type="Texture2D" uid="uid://6ql5a4jkmf85" path="res://assets/tonw/bk/045-trees.png" id="6_cs24j"]
 [ext_resource type="Texture2D" uid="uid://bbek7nutrkqyo" path="res://assets/forest/bk/055-coulds.png" id="7_0dn1h"]
 [ext_resource type="Texture2D" uid="uid://vb58rwk1iqou" path="res://assets/tonw/hunter_home.png" id="9_m3hgq"]
 [ext_resource type="Texture2D" uid="uid://bnn6ojmvf0r1i" path="res://assets/forest/tileset_forest.png" id="10_1urje"]
@@ -1504,7 +1504,7 @@ tracks/1/path = NodePath("HUD/iris_open:material:shader_parameter/radius")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 1),
+"times": PackedFloat32Array(0, 0.99),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [0.0, 1.5]
@@ -1892,7 +1892,7 @@ repeat_size = Vector2(288, 0)
 repeat_times = 3
 
 [node name="Sprite2D" type="Sprite2D" parent="BK/04,5" unique_id=713099799]
-texture = ExtResource("6_cs24j")
+texture = ExtResource("6_abke0")
 centered = false
 
 [node name="05" type="Parallax2D" parent="BK" unique_id=1733497464]
@@ -2302,12 +2302,11 @@ color = Color(0, 0, 0, 1)
 
 [node name="goal" type="ColorRect" parent="HUD" unique_id=1279369840]
 visible = false
-modulate = Color(1, 1, 1, 0)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -427.0
-offset_right = -427.0
+offset_right = -426.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)

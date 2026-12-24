@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 #constantes de velocidade e força do pulo
-const SPEED = 185.0
+const SPEED = 150.0
 const JUMP_FORCE = -300.0
 
 #variaveis referentes aos nodes q eu vou usar no script
@@ -87,9 +87,6 @@ func _physics_process(delta: float) -> void:
 		Globals.can_anim = false
 	else:
 		Globals.can_anim = true
-
-	if global_position.y >= 192 and !$sounds/audio_splash.playing:
-		$sounds/audio_splash.play()
 
 	move_and_slide()
 	return
@@ -179,6 +176,7 @@ func look_left():
 	texture.scale.x = -1
 
 func handle_death_zone():
+	$sounds/audio_splash.play()
 	Globals.health -= 2
 	Globals.health_changed.emit()
 	visible = false

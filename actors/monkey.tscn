@@ -231,6 +231,7 @@ tracks/2/keys = {
 
 [sub_resource type="Animation" id="Animation_4sd1n"]
 resource_name = "up"
+length = 0.6
 step = 0.1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -280,14 +281,14 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rsb1i"]
-size = Vector2(256, 44.75)
+size = Vector2(256, 192)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o2iis"]
-size = Vector2(256, 44.75)
+size = Vector2(208, 128)
 
 [node name="monkey" type="CharacterBody2D" unique_id=1823630902 groups=["animals", "monkey"]]
 collision_layer = 4
-collision_mask = 18
+collision_mask = 274
 script = ExtResource("1_cdijy")
 
 [node name="texture" type="Sprite2D" parent="." unique_id=1600514637]

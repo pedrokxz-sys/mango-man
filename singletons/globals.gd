@@ -5,7 +5,8 @@ signal health_changed
 var min:= 3
 var seg:= 0
 
-var mangos:= 0 
+var mangos:int= 0 
+var candys:int= 0
 
 var score:= 0
 

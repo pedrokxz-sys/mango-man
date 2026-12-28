@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://ctnn4mr0ckgeo"]
+
+[ext_resource type="Script" uid="uid://d0777or7frim1" path="res://scripts/mango.gd" id="1_jnyvt"]
+[ext_resource type="Texture2D" uid="uid://dwln3213t7hxh" path="res://assets/items/candy_box.png" id="2_kbmkr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_obqlh"]
+radius = 9.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oc2w8"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b58ky"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v80gu"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3k71"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0762u"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5eh7u"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7i7fl"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_70kjy"]
+atlas = ExtResource("2_kbmkr")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_obqlh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oc2w8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b58ky")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v80gu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3k71")
+}],
+"loop": 0,
+"name": &"collect",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0762u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5eh7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7i7fl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_70kjy")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="candy_box" type="Area2D" unique_id=106338739]
+collision_layer = 8
+script = ExtResource("1_jnyvt")
+item = "candy"
+
+[node name="collision" type="CollisionShape2D" parent="." unique_id=502428270]
+position = Vector2(0, -9)
+shape = SubResource("CircleShape2D_obqlh")
+
+[node name="anim" type="AnimatedSprite2D" parent="." unique_id=1918737723]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_obqlh")
+animation = &"collect"
+autoplay = "idle"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="anim" to="." method="_on_anim_animation_finished"]

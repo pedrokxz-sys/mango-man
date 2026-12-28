@@ -23,6 +23,7 @@ func _ready() -> void:
 	Globals.health = 6
 	Globals.score = 0
 	Globals.mangos = 0
+	Globals.candys = 0
 
 	Globals.player_start_position = player_start_position
 	Globals.player = player
@@ -74,8 +75,8 @@ func _player_forget_something():
 
 	player = Globals.player
 
-	if Globals.mangos < 30 or Globals.score < 15:
-		if player.global_position.x >= 5190:
+	if Globals.mangos < 30 or Globals.score < 15 or Globals.candys < 5:
+		if player.global_position.x >= 4784:
 			back.visible = true
 			label.text = "Você está esquecendo algo!"
 			while label.visible_ratio < 1:
@@ -83,6 +84,7 @@ func _player_forget_something():
 				label.visible_characters += 1
 	else:
 		$barrier/collision.disabled = true
+		Cutscenes.world_02_finished = true
 	if label.visible_ratio == 1 and label.text == "Você está esquecendo algo!":
 		await get_tree().create_timer(1).timeout
 		back.visible = false

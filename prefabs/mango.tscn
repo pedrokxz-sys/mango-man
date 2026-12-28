@@ -50,7 +50,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_71c8g")
 }],
-"loop": false,
+"loop": 0,
 "name": &"collect",
 "speed": 5.0
 }, {
@@ -67,7 +67,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_b0mjj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
@@ -78,11 +78,12 @@ radius = 9.0
 [node name="mango" type="Area2D" unique_id=196032973]
 collision_layer = 8
 script = ExtResource("1_7aa1i")
+item = "mango"
 
 [node name="anim" type="AnimatedSprite2D" parent="." unique_id=1019193871]
 position = Vector2(0, -8)
 sprite_frames = SubResource("SpriteFrames_omo2j")
-animation = &"idle"
+animation = &"collect"
 autoplay = "idle"
 
 [node name="collision" type="CollisionShape2D" parent="." unique_id=609351162]

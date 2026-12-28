@@ -7,14 +7,16 @@ extends Control
 @onready var seg_counter: Label = $container/timer_container/seg_counter
 
 func _ready() -> void:
-	candy_counter.text = str("%03d" % Globals.candys)
+	if candy_counter != null:
+		candy_counter.text = str("%03d" % Globals.candys)
 	mango_counter.text = str("%03d" % Globals.mangos)
 	score_counter.text = str("%02d" % Globals.score)
 	min_counter.text = str("%02d" % Globals.min)
 	seg_counter.text = str("%02d" % Globals.seg)
 
 func _process(_delta: float) -> void:
-	candy_counter.text = str("%03d" % Globals.candys)
+	if candy_counter != null:
+		candy_counter.text = str("%03d" % Globals.candys)
 	mango_counter.text = str("%03d" % Globals.mangos)
 	score_counter.text = str("%02d" % Globals.score)
 	min_counter.text = str("%02d" % Globals.min)

@@ -5,21 +5,21 @@ uniform float radius : hint_range(0.0, 1.5) = 0.0;
 uniform vec2 center = vec2(0.5, 0.5);
 
 void fragment() {
-    vec2 uv = UV;
+	vec2 uv = UV;
 
-    // Corrige a proporção do ColorRect
-    float aspect = 426.0 / 240.0;
+	// Corrige a proporção do ColorRect
+	float aspect = 426.0 / 240.0;
 
-    uv.x *= aspect;
+	uv.x *= aspect;
 
-    vec2 c = center;
-    c.x *= aspect;
+	vec2 c = center;
+	c.x *= aspect;
 
-    float dist = distance(uv, c);
+	float dist = distance(uv, c);
 
-    if (dist < radius) {
-        COLOR = vec4(0.0, 0.0, 0.0, 0.0);
-    } else {
-        COLOR = vec4(0.0, 0.0, 0.0, 1.0);
-    }
+	if (dist < radius) {
+		COLOR = vec4(0.0, 0.0, 0.0, 0.0);
+	} else {
+		COLOR = vec4(0.0, 0.0, 0.0, 1.0);
+	}
 }
